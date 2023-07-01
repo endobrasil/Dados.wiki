@@ -26,9 +26,44 @@ extrato
 
 https://github.com/endobrasil/EstudoPython/blob/main/dio/sistema_bancario.py
 
+parte dois do desafio anterior, evoluindo a conta, pegou foi viagem o prof...
+
+
+diferencas do projeto anterior
+saque 
+keyword only: saldo, valor, extrato, limite, numero_saques, limite_saques
+sugestão de retorno: saldo e extrato
+
+depósito
+recebe argumento por posição (positional only: saldo, valor, extrato
+sugestão retorno: saldo e extrato
+
+extrato
+recebe argumentos por posição e nome (positional only e keyword only
+argumentos posicionais: saldo, argumentos nomeados: extrato
+
+criando funções para criar uysuário e criar conta corrente, listar contas
+
+criar usuário
+armazenados em uma lista
+
+usuário (nome, nascimento, cpf e enredeço)
+endereço é uma string com o formato: logradouro - bairro - cidade/sigla e estado
+cpf somente números
+não pode cadastrar dois usuários com mesmo cpf
+
+contas
+armazenadas em lista
+conta (agencia, número)
+o número é sequencial
+número da ag é 0001
+o usuários pode ter várias contas, mas uma conta só tem um usuário.
 
 
 
 
 
+
+
+e terminado o módulo com desafios...
 	

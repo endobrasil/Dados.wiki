@@ -60,6 +60,11 @@ número da ag é 0001
 o usuários pode ter várias contas, mas uma conta só tem um usuário.
 
 
+https://github.com/endobrasil/EstudoPython/blob/main/dio/sistema_bancario_1.0.py
+
+
+
+
 
 
 
@@ -67,3 +72,44 @@ o usuários pode ter várias contas, mas uma conta só tem um usuário.
 
 e terminado o módulo com desafios...
 	
+
+
+https://academiapme-my.sharepoint.com/:p:/g/personal/renato_dio_me/EfdP8l5MJvRAmiZFTHypmeQBvVQrq0eWF21fgwJW4mO_qA?rtime=CvcCyoh620g
+https://github.com/julianazanelatto/mysql_sql_database_specialist
+
+Modelagem de dados e projetos lógicos na prática com sql
+   - introdução a bd
+      - visão geral de formação sql database specialist
+         - modelagem de dados
+            - funcional
+            - relacional
+         - desingn
+         - requisitos funcionais e não funcionais        
+      - cenário de dados
+      - o que são bd
+         - significados
+         - contexto
+         - coerẽncia
+         - propósito
+      - sgdb
+      - modelo de db relacional
+      - sgbd mais utilizados
+      - a era dos dados
+      - novo cenário e novas tecnologias
+   - Sistemas de gerenciamento de bd
+      - Abordagem de SGBDs versus Abordagem Tradicional
+      - Natureza Auto-descritiva da Abordagem de Banco de Dados
+      - Isolamento Program/data e Abstração
+      - Suporte à Múltiplas Visões dos Dados
+      - Compartilhamento de dados e Processamento de Transações Multiusuários
+      - Abordagem de banco de dados - Quais são os Atores em Banco de Dados
+      - Workers em background - Banco de Dados
+      - Vantagens de Utilizar a Abordagem de SGBDs
+         - controle de redundância
+         - restrinção de acesso
+         - provendo persistência
+         - backup e recorery
+      - Ganhos em utilizar SGBDs
+      - Quando não usar SGBDs
+         - custo benefício
+

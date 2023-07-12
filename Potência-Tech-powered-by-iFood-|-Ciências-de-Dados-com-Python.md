@@ -113,3 +113,69 @@ Modelagem de dados e projetos lógicos na prática com sql
       - Quando não usar SGBDs
          - custo benefício
 
+Modelagem de Dados para Banco de Dados
+   Introdução à Modelagem de dados - Parte 1
+   Introdução à Modelagem de dados - Parte 2
+      UML - fora do sgbd e trás pparadígimas de orientação aobjetos...
+   Instalação Mysql Windows
+   PostgreSQL Windows
+   Instalando MySQL no Ubuntu
+   Instalando PostgreSQL no Ubuntu
+   Explorando Comandos básicos SQL
+      conectando
+      mostrar db
+      create db
+      create tabela
+      primary key
+      tipos de dados
+      select
+Arquitetura de Banco de Dados
+
+   Arquitetura de BD: Modelos
+      o que é abstrair
+   Arquitetura de BD: Esquema, Instâncias e Estados de um BDs
+   Three-Schema Architecture
+      isolamento data / programa
+      catálogo
+      views
+   Linguagens para SGBD
+      DDL
+         SDL -> storage
+         VDL -> views
+      DML
+        inserção / recuperação
+        procedural -> alto nível (série de conjunto de dados por tempo)
+        não procedural -> bixo nível (aplicação)
+   Interfaces de SGBDs
+   Ambientes e utilities de SGBD
+   Arquitetura Modelo Cliente-Servidor
+   Classificação de SGBDs
+   Considerações Finais
+
+Fundamentos de Modelagem e Projeto de Banco de Dados
+      Discursando sobre as características de um Banco de Dados
+      Mundo Fechado e mini-mundo
+      Álgebra Relacional
+      Álgebra Relacional e Projeto de Bando de dados
+      Falando sobre Modelagem
+      Projeto: Como "nasce" um Banco de Dados?
+      Design de BDs - Projeto Conceitual
+      Projeto conceitual: Entendendo o passo a passo
+      Exemplificando o Projeto Conceitual e Processo
+      Implementação: Projeto Lógico e Físico
+      Fases de desenvolvimento de BDs e Aplicações
+      Aplicação: Modelagem de dados
+
+Modelo de Entidade Relacionamento com Banco de Dados
+      Modelo ER: Tipos de Entidades, Chaves e Atributos
+      Tipos de Atributos dento do Modelo ER
+      O que é a Entidade Fraca no modelo ER?
+      Exemplo de modelo conceitual - Company
+      Relacionamentos, Papéis e Constraints estruturais
+      Constraints de Relacionamentos Binários
+      Tipos de Entidades Fracas
+      Refinando o Design ER para Company
+      Alternativas - UML
+      Relacionamentos de Alto Grau
+      Exemplificação de Relacionamentos N-ário - Consulta médica
+      Exemplificação Relacionamentos N-ários - Curso e Entrevista

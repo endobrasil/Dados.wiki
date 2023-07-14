@@ -179,3 +179,25 @@ Modelo de Entidade Relacionamento com Banco de Dados
       Relacionamentos de Alto Grau
       Exemplificação de Relacionamentos N-ário - Consulta médica
       Exemplificação Relacionamentos N-ários - Curso e Entrevista
+
+Modelo Relacionamento de Entidade Aprimorado com Banco de Dados
+   Modelo EER (modelo Enhanced ER)
+      1970 - coisa de java
+      ERR: novos conceitos semânticos
+      Desenvolvida fora do ambiente BDs
+      Diagrama ERR
+      Entidade => Objetos
+         Generalização e Especialização
+            superclasse subclasse
+         Categoria ou Union Type
+   Herança
+   Especialização e Generalização
+      ai entra a teoria de conjuntos, onde um engenheiro é um empregado, uma secretária também, os elementos do subconjunto pertencem ao conjunto principal
+   Generalização vs Especialização
+   Constraints de Generalização e Especialização - parte 1
+   Hierárquia & Rede de Especialização
+   Modelagem de Union Types usando Categorias
+   Esquema EER & Definições formais
+   Decisão sobre Design de BD & UML
+   Terminologias Alternativas - parte 1
+   Terminologias Alternativas - parte 2

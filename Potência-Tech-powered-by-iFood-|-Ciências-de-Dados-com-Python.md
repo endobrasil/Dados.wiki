@@ -201,3 +201,51 @@ Modelo Relacionamento de Entidade Aprimorado com Banco de Dados
    Decisão sobre Design de BD & UML
    Terminologias Alternativas - parte 1
    Terminologias Alternativas - parte 2
+
+Modelo Relacional e Mapeamento Relacional com Banco de Dados
+   Apresentação do roteiro do curso
+   Conceitos de Modelo Relacional: Tupla, Atributo e Relação - Parte 1
+      tupla -> linha da tabela, instância
+   Conceitos de Modelo Relacional: Tupla, Atributo e Relação - Parte 2
+   Conceitos de Modelo Relacional: Cardinalidade, Domínio e Relação
+   Conceitos de Modelo Relacional: Conjunto de Tuplas
+   Conceitos de Modelo Relacional: Valores Nulos
+   Lógica de predicado dentro do mundo de SGBDs
+   Constraints do Modelo Relacional
+   Constraints Baseadas no Esquema do Banco de Dados
+   SGBDs e Esquemas Relacionais
+   Integridade Referencial de Entidade e Chaves Estrangeiras
+   Mapeamento ER – Relacional
+   Mapeamento de Relacionamentos Binários 1:1
+   Mapeamento de Relacionamentos Binários 1:N
+   Mapeamento de Relacionamentos Binários N:M
+   Mapeando atributos para o Modelo Relacional
+   Mapeamento de Relacionamentos N-ários
+   Mapeando os Componentes do EER – parte 1
+   Mapeando os Componentes do EER – parte 2
+   Estudo de caso: Mapeando o Esquema Conceitual (ER) para Relacional Dentro do Contexto de Ordem de Serviço
+      @-> https://app.diagrams.net/
+
+
+Primeiros Passos com SQL
+   Introdução ao SQL
+   Sublinguagens : Classificações de SQL - DDL
+   Explorando um Primeiro Exemplo utilizando DDL
+   Primeiro Contato com SQL e MySQL
+   Considerações sobre o ambiente do SGBD
+   Criando meu Primeiro Esquema no MySQL – parte 1
+   Criando meu Primeiro Esquema no MySQL – parte 2
+   Populando o Banco de Dados do Meu Primeiro Exemplo
+   Continuando com as Classificações (DML, DCL e DQL), Statements, Cláusulas, Termos e Esquema
+   Definindo o Esquema Relacional de COMPANY Com SQL
+   Tipos de dados no MySQL
+   Constraints: Especificando Restrições em SQL
+   Queries/Insertion com SQL
+   Adicionando constraints ao nosso Banco de dados
+   Adicionando constraints ao nosso Banco de dados com Alter Table
+   Persistindo informações no banco de dados Employee
+   Recuperando dados com Queries SQL
+   Nomes, Aliasing e Variação de Tuplas – SQL
+   Realizando Queries com Alias
+   When Good Statements Go Bad
+   MySQL e PostgreSQL e suas diferenças

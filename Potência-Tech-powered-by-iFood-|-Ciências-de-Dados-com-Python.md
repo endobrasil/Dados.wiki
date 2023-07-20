@@ -249,3 +249,46 @@ Primeiros Passos com SQL
    Realizando Queries com Alias
    When Good Statements Go Bad
    MySQL e PostgreSQL e suas diferenças
+
+Explorando Queries com SQL
+   Explorando os Comandos de DDL – Data Definition Language
+      update
+      drop
+      delete
+      alter
+   Manipulando o BD com comandos da DDL
+      -- comentários...
+   Elaborando queries SQL com Expressões
+   Submetendo Queries SQL com Expressões ao Banco de dados
+      select concat(fname, ' ',lname) as nome_completo, salary, round(salary*0.011,2) as INSS from employee;
+   Introdução a operações de conjuntos com SQL
+      like % e _
+      between
+   Mais Expressões e Operações de Conjuntos
+   Utilizando operadores Lógicos Like e Between
+   Exemplos de mais operadores lógicos
+      and
+      or      
+   Comandos baseados em operações matemáticas: UNION, INTERSECTION & EXCEPT
+   Vendo na prática como funcionam as operações matemáticas com SQL
+      create table r(a char(2));
+      create table s(a char(2));
+      insert into r(a) values ('a1'),('a2'),('a2'),('a3');
+      insert into s(a) values ('a1'),('a1'),('a2'),('a3'),('a3'),('a4'),('a5'),;
+      except -> not in
+         select * from s where a not in (select a from r)
+         (select distinct r.a from r) union (select distinct s.a from s)
+         (select r.a from r) union (select distinct s.a from s)
+      intersect
+         select distinct r.a from r where r.a in(select s.a from s);
+   Nested Queries (Subqueries) com SQL - Parte 1
+      comparação por atributos buscados
+      nested query - consulta aninhada
+      consulta externa e interna
+   Nested Queries (Subqueries) com SQL - Parte 2
+      exists
+      not exists
+      unique
+   Criando subqueries para recuperar informações no banco de dados
+   Segundo exemplo de utilização de Subqueries SQL
+   Utilizando Exists, Unique e comparação com conjuntos explícitos em Queries SQL

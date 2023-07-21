@@ -292,3 +292,54 @@ Explorando Queries com SQL
    Criando subqueries para recuperar informações no banco de dados
    Segundo exemplo de utilização de Subqueries SQL
    Utilizando Exists, Unique e comparação com conjuntos explícitos em Queries SQL
+
+
+
+Criando Queries com Funções e Cláusulas de Agrupamentos
+   ORDER BY: Cláusulas de ordenação com SQL
+      limit
+   Ordenação com SQL utilizando expressões
+   Aplicando Ordenação as Consultas de Banco de Dados
+   Funções de agregação com SQL
+      count
+      sum
+      min
+      max
+      average
+   GROUP BY: Cláusulas de agrupamento com SQL
+   Agrupando registros no Banco de Dados
+   Explorando cláusulas de agrupamento com SQL
+   Entendendo o HAVING Statement
+      having: filtragem dos grupos
+   Aplicando a cláusula HAVING ao Banco de Dados
+   Review: Reforçando a diferença entre ORDER BY e GROUP BY
+
+Agrupando Registros e Tabelas com Join Statement
+   Apresentação inicial do curso
+   CASE statement
+      case ->when
+          ...then -> end
+      troca de um valor
+      condição para troca
+      mapeamento de valores de correspondência
+   Agrupamentos com CASE      
+   O caso zero/null trick
+   Criando Queries com CASE statement
+   Entendendo Queries de múltiplas tabelas com JOIN
+   Queries com INNER JOIN
+   Aplicando JOIN statement ao cenário Employee
+   Agrupamento com mais de duas tabelas e JOIN
+      o primeiro join cria uma tabela nova e esta nova é que fará o join com o próxima tabela...
+   Criando uma Query SQL com JOIN entre três tabelas
+   A ordem importa em queries JOIN?
+   Nested (Subqueries) com JOIN Statement
+   Self JOIN: Mesma tabela em uma Query JOIN
+   Comparando condições de Junção e Filtros
+   Como utilizar o OUTER JOIN Statement?
+   Quando aplicar o LEFT JOIN ou OUTER JOIN
+   Entendendo melhor os tipos de JOINs
+   Explorando ainda mais NATURAL JOIN
+   Referências para estudo
+
+
+

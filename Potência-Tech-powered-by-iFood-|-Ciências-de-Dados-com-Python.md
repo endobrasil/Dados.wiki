@@ -447,6 +447,7 @@ Criando o esquema de banco de dados - Script SQL
 
 
 
+https://github.com/endobrasil/Dados/tree/main/dio.iFood
 
 entregar via github
 - replicar o que ela fez

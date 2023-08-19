@@ -465,13 +465,31 @@ entregar via github
 	junção entre tabelas
 
 
+Fundamentos e Técnicas de Machine Learning
+	Fundamentos de ETL (Extract, Transform, Load) com Python
+		* Extract, Transform and Load
+	Apresentação
+		* Ai como eu sou gostoso
+	Introdução para ETL
+	Etapas para ETL
+	Ferramentas aplicadas para ETL
+	Introdução à biblioteca Pandas
+	Biblioteca Pandas e suas funções
+	Introdução à biblioteca Scikit Learn
+	Manipulando Dados com Pandas em Python
+	Framework Luigi para ETL com Python
+	Encerramento
 
 
+Introdução ao Machine Learning
+	Introdução ao Machine Learning
+	Métodos de Machine Learning e suas aplicações
+	Machine Learning aplicados em sistemas reais
+	Modelos de Machine Learning para Visão Computacional
 
 
-
-
-
-
-
+Redes Neurais Artificiais
+	Redes Neurais Artificiais
+	Treinamento de uma Rede Neural Artificial
+	Classificação: Execução da Rede Neural Artificial
 
